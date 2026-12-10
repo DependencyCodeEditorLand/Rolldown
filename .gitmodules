@@ -1,8 +1,11 @@
 [submodule "rollup"]
 	path = rollup
 	url = https://github.com/rollup/rollup.git
+	ignore = all
 	branch = Integration
+
 [submodule "test262"]
 	path = test262
 	url = https://github.com/tc39/test262.git
+	ignore = all
 	branch = Integration
