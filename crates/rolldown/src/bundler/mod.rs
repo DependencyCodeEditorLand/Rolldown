@@ -7,4 +7,5 @@ mod impl_bundler_incremental_build;
 mod impl_bundler_testing;
 
 pub use self::bundler::Bundler;
+#[cfg(feature = "experimental")]
 pub use self::bundler::HmrMergedModule;

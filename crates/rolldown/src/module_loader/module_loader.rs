@@ -369,6 +369,7 @@ impl<'a, Fs: FileSystem + Clone + 'static> ModuleLoader<'a, Fs> {
   /// A lazy compile turns this off: a broken file that waits in `pending_rescans` must not fail
   /// the scan of an unrelated route. The HMR stage and the builds keep it on, so they retry the
   /// whole queue. See internal-docs/lazy-compilation/design.md ("Repeat Visits").
+  #[cfg(feature = "experimental")]
   pub fn set_retry_pending_rescans(&mut self, retry: bool) {
     self.retry_pending_rescans = retry;
   }
